@@ -1,0 +1,100 @@
+*{
+  margin: 0px;
+}
+.main{
+  min-height: 76vh;
+}
+body{
+  background-image:linear-gradient(to right,#008aea,#0028fc);
+  color: white;
+  font-family: sans-serif;
+  font-variant: bold;
+  font-size: 20px;
+}
+nav{
+    background-image:linear-gradient(to right,#009aeb,#0008fb);
+    display: flex;
+    align-items: center;
+    justify-content:space-between ;     
+}
+.navtext a{
+  margin: 10px;
+  text-decoration: none;
+  color: white;
+}
+footer{
+  margin: auto;
+  background-image:linear-gradient(to left,#005ae2,#00217a);
+    padding: 50px;
+  text-align: center;
+}
+
+.pinkButton{
+  text-align: center;
+  background-color: #f96aaa;
+  padding: 15px;
+  padding-left: 40px;
+  padding-right:40px;
+  border-radius: 35px;
+  color: white;
+  text-decoration: none;
+}
+.hero{
+  display: flex;
+    justify-content: center;
+  align-items: center;
+  margin-top: 100px;
+}
+
+.text{
+  display: flex;
+  flex-direction: column;;
+  gap: 25px;
+}
+
+.data{
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.data a{
+    margin-left:20px;
+  margin-right:20px;
+  gap: 30px;
+}
+.data img{
+  margin-left:20px;
+  margin-right:20px;
+  border-radius:3px;
+}
+
+.textData{
+  display: flex;
+}
+
+.textData a{
+  font-size: 10px;
+}
+
+.column{
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+}
+
+.column img{
+  margin-bottom: 20px;
+}
+
+#F{
+  width: 50px;
+  background-color: white;
+  padding-left:10px;
+  padding-right:10px;
+}
+#a100{
+  font-size: 50px;
+}
