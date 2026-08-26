@@ -1,4 +1,4 @@
-import FigureNotFound from "@/components/figureNotFound"
+import FigureNotFound from "@/components/FigureNotFound"
 
 export default function NotFound(){
 

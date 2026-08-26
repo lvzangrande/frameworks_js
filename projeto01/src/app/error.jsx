@@ -1,6 +1,6 @@
 'use client'
 
-import FigureError from "@/components/figureError"
+import FigureError from "@/components/FigureError"
 import { useEffect } from "react"
 
 export default function Error({error, retry}){

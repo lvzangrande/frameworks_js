@@ -1,4 +1,4 @@
-import Figureloading from "@/components/figureloading"
+import Figureloading from "@/components/Figureloading"
 
 export default function loading(){
     

@@ -1,8 +1,8 @@
 import CardProduto from "@/components/cardProdutos";
 import "./produtos.css"
 
-export default function Produtos(){
-    
+
+export default function produtos({    
     const listaProdutos = [
         {
             id: 1,
@@ -35,8 +35,8 @@ export default function Produtos(){
             imagem: "sabonete.png",
             preco: 1.50
         }
-    ];
-
+    ]
+})
     
     
     return(
@@ -60,4 +60,3 @@ export default function Produtos(){
             </div>
         </>
     )
-}
