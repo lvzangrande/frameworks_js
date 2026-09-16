@@ -1,8 +1,7 @@
 import CardProduto from "@/components/cardProdutos";
-import "./produtos.css"
+import "./produtos.css";
 
-
-export default function produtos({    
+export default function Produtos() {
     const listaProdutos = [
         {
             id: 1,
@@ -11,7 +10,6 @@ export default function produtos({
             imagem: "detergente.png",
             preco: 4.50
         },
-
         {
             id: 2,
             titulo: "Sabão em pó",
@@ -19,15 +17,13 @@ export default function produtos({
             imagem: "sabaoempo.png",
             preco: 4.50
         },
-
         {
             id: 3,
-            titulo: "Desifetante MINUA",
+            titulo: "Desinfetante MINUA",
             descricao: "hmm é cremoso é saboroso perai errei",
             imagem: "desinfetante.png",
             preco: 4.00
         },
-        
         {
             id: 4,
             titulo: "Sabonete DOVE",
@@ -35,28 +31,25 @@ export default function produtos({
             imagem: "sabonete.png",
             preco: 1.50
         }
-    ]
-})
-    
-    
-    return(
-        <>
-            <h1>pagina de listagem de produtos</h1>
+    ];
 
-            {/* aqui é onde ficarão os cards de produto  */}
+    return (
+        <>
+            <h1>página de listagem de produtos</h1>
 
             <div className="card-container">
-
-            {listaProdutos.map((produto, idx) => {
-                return <CardProduto
-                    // key={produto.id}
-                    key={idx}
-                    titulo={produto.titulo}
-                    descricao={produto.descricao}
-                    imagem={produto.imagem}
-                    preco={produto.preco}
-                />
-            })}
+                {listaProdutos.map((produto) => {
+                    return (
+                        <CardProduto
+                            key={produto.id}
+                            titulo={produto.titulo}
+                            descricao={produto.descricao}
+                            imagem={produto.imagem}
+                            preco={produto.preco}
+                        />
+                    );
+                })}
             </div>
         </>
-    )
+    );
+}

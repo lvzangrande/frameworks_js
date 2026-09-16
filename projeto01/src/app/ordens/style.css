@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+#form{
+    text-align: center;
+    background-color: #062358;
+    color: aliceblue;
+}
+table{
+    margin-top: 40px;
+    background-color: #357cff;
+    color: azure;
+    text-align: center;
+}
+td{
+    margin: 0;
+    border: solid 5px #062358;
+}
+#statusC{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: chartreuse;
+    border-radius: 100px;
+    width: 30px;
+    height: 30px;
+    margin: 10px;
+}
